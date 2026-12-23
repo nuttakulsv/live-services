@@ -1,0 +1,12 @@
+{
+  "name": "live-services",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node src/check.js",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cosmodex",
+    "name": "CosmoDex",
+    "url": "https://cosmodex.nuttakul-sv.workers.dev/v1/galaxies/andromeda",
+    "expect": "Andromeda Galaxy"
+  },
+  {
+    "id": "infra-toybox",
+    "name": "Infra Toybox",
+    "url": "https://infra-toybox.nuttakul-sv.workers.dev/",
+    "expect": "system architecture simulator"
+  },
+  {
+    "id": "fairbill",
+    "name": "FairBill",
+    "url": "https://fairbill.nuttakul-sv.workers.dev/v1/split/equal?total=100&people=3&currency=USD",
+    "expect": "\"amount\":33.34"
+  },
+  {
+    "id": "unitprice",
+    "name": "UnitPrice",
+    "url": "https://unitprice.nuttakul-sv.workers.dev/v1/parse?text=6x330ml",
+    "expect": "1980"
+  },
+  {
+    "id": "dateclear",
+    "name": "DateClear",
+    "url": "https://dateclear.nuttakul-sv.workers.dev/v1/format?date=2027-04-03&locale=fr-FR&style=all",
+    "expect": "avril"
+  },
+  {
+    "id": "shelfdays",
+    "name": "ShelfDays",
+    "url": "https://shelfdays.nuttakul-sv.workers.dev/v1/foods?q=milk",
+    "expect": "milk"
+  }
+]
