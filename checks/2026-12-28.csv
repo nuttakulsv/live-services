@@ -1,0 +1,7 @@
+time,service,result,status,ms,attempts,reason
+2026-12-28T00:15:25.095Z,cosmodex,good,200,694,1,
+2026-12-28T00:15:25.173Z,infra-toybox,good,200,153,1,
+2026-12-28T00:15:25.174Z,fairbill,good,200,147,1,
+2026-12-28T00:15:25.175Z,unitprice,good,200,200,1,
+2026-12-28T00:15:25.176Z,dateclear,good,200,279,1,
+2026-12-28T00:15:25.176Z,shelfdays,good,200,240,1,
