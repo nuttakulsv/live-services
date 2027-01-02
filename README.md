@@ -1,15 +1,15 @@
 # Service levels
 
-Updated 2027-01-02 02:14 UTC. Day 10 of the first 90-day window.
+Updated 2027-01-02 09:09 UTC. Day 11 of the first 90-day window.
 
 | Service | Availability | Bad checks | Budget used | p50 | p95 | Under 1 s | Checks | Coverage |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [CosmoDex](https://cosmodex.nuttakul-sv.workers.dev) | 100.00% | 0 | 0% | 799 ms | 1516 ms | 71.4% | 42 | 4% |
-| [Infra Toybox](https://infra-toybox.nuttakul-sv.workers.dev) | 100.00% | 0 | 0% | 194 ms | 343 ms | 100.0% | 42 | 4% |
-| [FairBill](https://fairbill.nuttakul-sv.workers.dev) | 100.00% | 0 | 0% | 204 ms | 341 ms | 100.0% | 42 | 4% |
-| [UnitPrice](https://unitprice.nuttakul-sv.workers.dev) | 100.00% | 0 | 0% | 224 ms | 433 ms | 97.6% | 42 | 4% |
-| [DateClear](https://dateclear.nuttakul-sv.workers.dev) | 100.00% | 0 | 0% | 311 ms | 495 ms | 100.0% | 42 | 4% |
-| [ShelfDays](https://shelfdays.nuttakul-sv.workers.dev) | 100.00% | 0 | 0% | 240 ms | 371 ms | 100.0% | 42 | 4% |
+| [CosmoDex](https://cosmodex.nuttakul-sv.workers.dev) | 100.00% | 0 | 0% | 799 ms | 1516 ms | 72.1% | 43 | 4% |
+| [Infra Toybox](https://infra-toybox.nuttakul-sv.workers.dev) | 100.00% | 0 | 0% | 194 ms | 343 ms | 100.0% | 43 | 4% |
+| [FairBill](https://fairbill.nuttakul-sv.workers.dev) | 100.00% | 0 | 0% | 204 ms | 341 ms | 100.0% | 43 | 4% |
+| [UnitPrice](https://unitprice.nuttakul-sv.workers.dev) | 100.00% | 0 | 0% | 224 ms | 433 ms | 97.7% | 43 | 4% |
+| [DateClear](https://dateclear.nuttakul-sv.workers.dev) | 100.00% | 0 | 0% | 311 ms | 495 ms | 100.0% | 43 | 4% |
+| [ShelfDays](https://shelfdays.nuttakul-sv.workers.dev) | 100.00% | 0 | 0% | 240 ms | 371 ms | 100.0% | 43 | 4% |
 
 Objectives over 90 days: 99.5% of checks are good, and 95% of good checks finish within 1 s. The budget is 43 bad checks per service. Coverage is the share of the planned checks, one every 15 minutes, that GitHub really ran.
 
